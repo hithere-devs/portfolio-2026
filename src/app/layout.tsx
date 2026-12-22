@@ -17,33 +17,23 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-	title: 'Azhar Mahmood | Full Stack Developer',
+	metadataBase: new URL('https://hitheredevs.com'),
+	title: 'Azhar Mahmood | AI Engineer & Tech Lead',
 	description:
-		'Full Stack Developer & DevOps Engineer. Building scalable applications with React, Node.js, and Cloud technologies.',
+		'First engineer at Samora AI (YC W26). I built the voice pipeline that now handles 100,000+ calls a day, and the evals and post-training behind it.',
 	openGraph: {
 		type: 'website',
 		locale: 'en_US',
 		url: 'https://hitheredevs.com/',
-		title: 'Azhar Mahmood | Full Stack Developer',
+		title: 'Azhar Mahmood | AI Engineer & Tech Lead',
 		description:
-			'Full Stack Developer & DevOps Engineer. Building scalable applications with React, Node.js, and Cloud technologies.',
-		images: [
-			{
-				url: 'https://res.cloudinary.com/chintukepapa/image/upload/v1732861019/af0q93kahobk0luyir5c.png',
-				width: 1200,
-				height: 630,
-				alt: 'Azhar Mahmood',
-			},
-		],
+			'First engineer at Samora AI (YC W26). I built the voice pipeline that now handles 100,000+ calls a day, and the evals and post-training behind it.',
 	},
 	twitter: {
 		card: 'summary_large_image',
-		title: 'Azhar Mahmood | Full Stack Developer',
+		title: 'Azhar Mahmood | AI Engineer & Tech Lead',
 		description:
-			'Full Stack Developer & DevOps Engineer. Building scalable applications with React, Node.js, and Cloud technologies.',
-		images: [
-			'https://res.cloudinary.com/chintukepapa/image/upload/v1732861019/af0q93kahobk0luyir5c.png',
-		],
+			'First engineer at Samora AI (YC W26). I built the voice pipeline that now handles 100,000+ calls a day, and the evals and post-training behind it.',
 	},
 };
 

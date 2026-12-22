@@ -1,46 +1,38 @@
-'use client';
-import { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import Nav from '@/components/nav';
 import Footer from '@/components/footer';
-import Reachinbox from './pages/reachinbox';
-import SamoraAI from './pages/samora-ai';
-import Openinapp from './pages/openinapp';
-import Jarviot from './pages/jarviot';
-import Caresy from './pages/caresy';
-import Saddweb from './pages/saddweb';
+import { companies, getCompanyBySlug } from '@/data/companies';
 import { COMPANY_PAGE_MAPPINGS } from '@/lib/constants';
+import CaseStudyPage from './case-study-page';
 
-const Page = () => {
-	// render based on the slug
-	const slug = usePathname().split('/')[1];
-	console.log(slug);
+interface Props {
+	params: { slug: string[] };
+}
 
-	const [curPage, setCurPage] = useState('');
+const readSlug = ({ slug }: Props['params']) => decodeURIComponent(slug.join('/'));
 
-	useEffect(() => {
-		const pageKey =
-			COMPANY_PAGE_MAPPINGS[slug as keyof typeof COMPANY_PAGE_MAPPINGS];
-		if (pageKey) {
-			setCurPage(pageKey);
-		}
-		// If no mapping found, could redirect to 404 page
-	}, [slug]);
+export function generateStaticParams() {
+	return companies.map((c) => ({ slug: [c.slug] }));
+}
+
+export function generateMetadata({ params }: Props): Metadata {
+	const company = getCompanyBySlug(readSlug(params));
+	if (!company) return {};
+	return { title: `${company.name} | Azhar Mahmood`, description: company.description };
+}
+
+export default function Page({ params }: Props) {
+	const key = COMPANY_PAGE_MAPPINGS[readSlug(params) as keyof typeof COMPANY_PAGE_MAPPINGS];
+	if (!key) notFound();
 
 	return (
 		<main className='flex flex-col min-h-screen bg-background selection:bg-primary/20'>
 			<Nav />
 			<div className='flex-grow w-full'>
-				{curPage === 'samora-ai' && <SamoraAI />}
-				{curPage === 'reachinbox' && <Reachinbox />}
-				{curPage === 'openinapp' && <Openinapp />}
-				{curPage === 'jarviot' && <Jarviot />}
-				{curPage === 'caresy' && <Caresy />}
-				{curPage === 'saddweb' && <Saddweb />}
+				<CaseStudyPage page={key} />
 			</div>
 			<Footer />
 		</main>
 	);
-};
-
-export default Page;
+}

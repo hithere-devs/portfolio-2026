@@ -15,7 +15,7 @@ export default function Footer({ className = '' }: FooterProps) {
 							hit here<span className='text-brand'> devs</span>
 						</p>
 						<p className='text-sm text-muted-foreground'>
-							Building digital experiences that matter.
+							Voice agents, evals and the systems under them.
 						</p>
 					</div>
 

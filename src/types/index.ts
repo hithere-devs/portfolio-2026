@@ -29,6 +29,7 @@ export interface Company {
     slug: string;
     tags: string[];
     description: string;
+    highlights?: string[];
 }
 
 // Project Types
@@ -36,6 +37,7 @@ export interface Project {
     title: string;
     description: string;
     link: string;
+    source?: string;
     tag: string;
 }
 

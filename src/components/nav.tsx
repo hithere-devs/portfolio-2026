@@ -202,7 +202,7 @@ const Nav = () => {
 							className='w-full'
 						>
 							<Link
-								href={item.href}
+								href={item.id === 'about' ? '/#top' : item.href}
 								onClick={() => setIsOpen(false)}
 								className='font-display block w-full text-center text-4xl md:text-6xl font-extrabold tracking-tighter hover:text-brand transition-all duration-300'
 							>

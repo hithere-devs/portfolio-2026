@@ -19,7 +19,7 @@ export default function WritingTeaser() {
 	};
 
 	return (
-		<section className='container mx-auto px-6 py-24'>
+		<section className='container mx-auto max-w-7xl px-6 rail:pl-16 py-20 lg:py-32'>
 			<div className='grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-24'>
 				{/* intro */}
 				<motion.div
@@ -30,7 +30,7 @@ export default function WritingTeaser() {
 					className='flex flex-col gap-6 lg:col-span-5 lg:sticky lg:top-24'
 					style={{ height: 'max-content' }}
 				>
-					<h2 className='font-display text-5xl font-extrabold leading-[0.9] tracking-tighter md:text-7xl'>
+					<h2 className='font-display text-5xl font-extrabold leading-[0.9] tracking-tighter md:text-7xl lg:text-8xl'>
 						FROM THE <br /> <span className='text-brand'>BUILD</span>
 					</h2>
 					<p className='max-w-md text-xl text-muted-foreground'>

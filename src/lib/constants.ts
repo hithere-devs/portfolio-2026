@@ -1,7 +1,8 @@
 // Contact Information
 export const CONTACT_INFO = {
     calendly: 'https://calendly.com/mywritingfrenzy/30min',
-    resume: 'https://drive.google.com/file/d/1nC7uTzEePZscwHJTn72hXHeiiwUemNhD/view',
+    email: 'hithere.azhar@gmail.com',
+    resume: 'https://drive.google.com/file/d/1mg9SM8cFg2G58FeRX21Sa-c_0siJLb-4/view',
 } as const;
 
 // Navigation

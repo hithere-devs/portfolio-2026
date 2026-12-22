@@ -24,7 +24,7 @@ const HowWeWalkedIntoYC = () => {
 				lede='The story of taking Samora’s voice engine from an empty repo to a production system that handles real phone calls, in real dialects, at real scale, and why I never doubted YC would say yes.'
 				meta={[
 					{ label: 'Company', value: 'Samora AI (YC W26)' },
-					{ label: 'My role', value: 'First engineer → Team Lead' },
+					{ label: 'My role', value: 'First engineer → Tech Lead' },
 					{ label: 'Topic', value: 'Building from zero to YC' },
 					{ label: 'Read', value: '8 min' },
 				]}

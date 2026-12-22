@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import plugin from "tailwindcss/plugin";
 
 const config: Config = {
     darkMode: ["class"],
@@ -99,6 +100,14 @@ const config: Config = {
   		}
   	}
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [
+    require("tailwindcss-animate"),
+    plugin(({ addVariant }) => {
+      // Phones with the browser bars showing.
+      addVariant("short", "@media (max-height: 760px)");
+      // Widths where the scroll progress line would run through page text.
+      addVariant("rail", "@media (min-width: 768px) and (max-width: 1399px)");
+    }),
+  ],
 };
 export default config;

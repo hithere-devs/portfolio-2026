@@ -1,57 +1,47 @@
 import { ProjectsData } from '@/types';
 
 export const projectsData: ProjectsData = {
-    featured: [
-        {
-            title: 'Hithere Mail',
-            description:
-                'A Superhuman-style email client to read, reply, manage, summarize and send mail, with AI features that can run against local LLMs.',
-            link: 'https://mail.hitheredevs.com',
-            tag: 'AI / Product',
-        },
-        {
-            title: 'Doc Assist',
-            description:
-                'Turn any document into an interactive chat. Upload, ask questions, and get grounded answers with retrieval-augmented AI.',
-            link: 'https://doc-assist.hitheredevs.com',
-            tag: 'AI / RAG',
-        },
-        {
-            title: 'Autoflow',
-            description:
-                'A workflow automation platform to build AI pipelines with a drag-and-drop canvas, no glue code required.',
-            link: 'https://github.com/hithere-devs/autoflow',
-            tag: 'AI / Platform',
-        },
-    ],
-    past: [
-        {
-            title: 'Warmup Tool',
-            description:
-                'A tool to parse and categorize emails from Gmail and Outlook accounts, then respond to them automatically using AI.',
-            link: 'https://github.com/hithere-devs/warmup-tool',
-            tag: 'Automation',
-        },
-        {
-            title: 'You Reply',
-            description:
-                'AI-powered YouTube comment assistant that drafts compelling, on-brand replies to boost engagement.',
-            link: 'https://github.com/hithere-devs/youreply',
-            tag: 'AI',
-        },
-        {
-            title: 'Movie App',
-            description:
-                'A react native app to search for movies and tv shows, and get details using IMDB APIs.',
-            link: 'https://github.com/hithere-devs/movieapp',
-            tag: 'Development',
-        },
-        {
-            title: 'Tweet Bot',
-            description:
-                'A tool to automate tweets about your progress on github, leetcode & other platforms.',
-            link: 'https://tweet-bot.ayanmn18.live',
-            tag: 'Design',
-        },
-    ],
+	featured: [
+		{
+			title: 'ClientSQL',
+			description:
+				'Teams hand AI coding tools shared production credentials with no scope and no trail. ClientSQL gives every person and every client its own access. An agent can never do more than its human, and risky changes wait for someone else to approve them.',
+			link: 'https://clientsql.com',
+			tag: '13 Go services, 140+ tests, built solo',
+		},
+		{
+			title: 'mutefeed',
+			description:
+				'A Chrome extension that scores each LinkedIn post against what you care about and folds away the rest. The model answers 13 typed questions instead of writing an opinion, so every score is a number you can set a limit on. It still works offline.',
+			link: 'https://mutefeed.lol',
+			source: 'https://github.com/hithere-devs/signal-linkedin',
+			tag: 'TypeScript, React, Manifest V3',
+		},
+	],
+	past: [
+		{
+			title: 'Autoflow',
+			description: 'AI workflows on a drag-and-drop canvas',
+			link: 'https://github.com/hithere-devs/autoflow',
+			tag: 'Platform',
+		},
+		{
+			title: 'Warmup Tool',
+			description: 'Sorts Gmail and Outlook mail, then replies with AI',
+			link: 'https://github.com/hithere-devs/warmup-tool',
+			tag: 'Automation',
+		},
+		{
+			title: 'You Reply',
+			description: 'Drafts replies to YouTube comments',
+			link: 'https://github.com/hithere-devs/youreply',
+			tag: 'AI',
+		},
+		{
+			title: 'Movie App',
+			description: 'Film and TV search in React Native',
+			link: 'https://github.com/hithere-devs/movieapp',
+			tag: 'Mobile',
+		},
+	],
 };
