@@ -18,6 +18,38 @@ export const projectsData: ProjectsData = {
 			tag: 'TypeScript, React, Manifest V3',
 		},
 	],
+	more: [
+		{
+			title: 'Huntly Job Hunters',
+			description:
+				'Finds jobs that fit your resume and applies to them. I built the apply engine. It reads the employer’s own form, checks every field after filling it, and asks you instead of guessing.',
+			credit: 'With Ayan Mansuri',
+			link: 'https://job-hunters-ui.vercel.app',
+			source: 'https://github.com/hithere-devs/Job-Hunters-api',
+		},
+		{
+			title: 'Optimus Code',
+			description:
+				'Daily practice for coding and system design interviews. You set a goal for each track, and a day only turns green when all of them are done.',
+			credit: 'With Ayan Mansuri',
+			link: 'https://optimus-code-ui.vercel.app',
+		},
+		{
+			title: 'Family Tree',
+			description:
+				'A searchable tree for my relatives, in English and Urdu. It works out how any two people are related, and routes the lines so they never cross a person.',
+			credit: 'Solo',
+			note: 'Private, for family only',
+		},
+		{
+			title: 'Quran Recitation Tracker',
+			description:
+				'Start reciting and it finds the surah and ayah, then highlights each word as you say it. It matches against all 6,236 ayat in the browser.',
+			credit: 'Solo',
+			link: 'https://quran-rt.vercel.app',
+			source: 'https://github.com/hithere-devs/quran-rt',
+		},
+	],
 	past: [
 		{
 			title: 'Autoflow',

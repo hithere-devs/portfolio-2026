@@ -6,11 +6,11 @@ import Link from 'next/link';
 import { projectsData } from '@/data/projects';
 import { cn } from '@/lib/utils';
 import ClientSqlDemo from './clientsql-demo';
+import MoreBuilds from './more-builds';
 import MutefeedDemo from './mutefeed-demo';
+import ProjectLink from './project-link';
 
 const demos = [ClientSqlDemo, MutefeedDemo];
-
-const getDomain = (link: string) => new URL(link).hostname.replace(/^www\./, '');
 
 export default function WorkSection() {
 	return (
@@ -40,18 +40,8 @@ export default function WorkSection() {
 								<p className='mt-5 text-lg leading-relaxed text-slate-300 text-pretty'>{project.description}</p>
 								<p className='mt-4 text-sm text-muted-foreground'>{project.tag}</p>
 								<div className='mt-6 flex flex-wrap gap-x-8'>
-									{[project.link, project.source].filter(Boolean).map((href) => (
-										<Link
-											key={href}
-											href={href!}
-											target='_blank'
-											rel='noopener noreferrer'
-											className='group inline-flex min-h-11 items-center gap-1.5 font-semibold underline decoration-brand decoration-2 underline-offset-8 transition-colors hover:text-brand'
-										>
-											{href === project.source ? 'Source' : getDomain(href!)}
-											<ArrowUpRight className='h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5' />
-										</Link>
-									))}
+									<ProjectLink href={project.link} />
+									{project.source && <ProjectLink href={project.source} label='Source' />}
 								</div>
 							</motion.div>
 							<motion.div
@@ -68,6 +58,8 @@ export default function WorkSection() {
 					);
 				})}
 			</div>
+
+			<MoreBuilds />
 
 			<ul className='mt-24 lg:mt-40'>
 				{projectsData.past.map((project) => (

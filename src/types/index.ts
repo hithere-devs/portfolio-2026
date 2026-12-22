@@ -41,8 +41,18 @@ export interface Project {
     tag: string;
 }
 
+export interface CreditedProject {
+    title: string;
+    description: string;
+    credit: string;
+    link?: string;
+    source?: string;
+    note?: string;
+}
+
 export interface ProjectsData {
     featured: Project[];
+    more: CreditedProject[];
     past: Project[];
 }
 
