@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import { projectsData } from '@/data/projects';
 import { FamilyTreeDemo, HuntlyDemo, OptimusDemo, QuranDemo } from './mini-demos';
-import ProjectLink from './project-link';
+import ProjectLink, { PostLink } from './project-link';
 
 // Same order as projectsData.more.
 const demos = [HuntlyDemo, OptimusDemo, FamilyTreeDemo, QuranDemo];
@@ -33,6 +33,7 @@ export default function MoreBuilds() {
 								{project.note && `. ${project.note}.`}
 							</p>
 							<div className='mt-3 flex flex-wrap gap-x-8'>
+								{project.post && <PostLink slug={project.post} label={project.title === 'Optimus Code' ? 'How I made its ad' : undefined} />}
 								{project.link && <ProjectLink href={project.link} />}
 								{project.source && <ProjectLink href={project.source} label='Source' />}
 							</div>

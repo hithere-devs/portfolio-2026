@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
 import ClientSqlDemo from './clientsql-demo';
 import MoreBuilds from './more-builds';
 import MutefeedDemo from './mutefeed-demo';
-import ProjectLink from './project-link';
+import ProjectLink, { PostLink } from './project-link';
 
 const demos = [ClientSqlDemo, MutefeedDemo];
 
@@ -40,6 +40,7 @@ export default function WorkSection() {
 								<p className='mt-5 text-lg leading-relaxed text-slate-300 text-pretty'>{project.description}</p>
 								<p className='mt-4 text-sm text-muted-foreground'>{project.tag}</p>
 								<div className='mt-6 flex flex-wrap gap-x-8'>
+									{project.post && <PostLink slug={project.post} />}
 									<ProjectLink href={project.link} />
 									{project.source && <ProjectLink href={project.source} label='Source' />}
 								</div>

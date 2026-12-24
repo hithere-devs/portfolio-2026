@@ -38,6 +38,8 @@ export interface Project {
     description: string;
     link: string;
     source?: string;
+    /** Slug of the blog post about this project. */
+    post?: string;
     tag: string;
 }
 
@@ -47,6 +49,7 @@ export interface CreditedProject {
     credit: string;
     link?: string;
     source?: string;
+    post?: string;
     note?: string;
 }
 

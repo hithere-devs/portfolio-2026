@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import React, { useState, useEffect } from 'react';
 import { socialLinks } from '@/data/social-links';
 import { cn } from '@/lib/utils';
@@ -26,7 +27,9 @@ const menuItems = [
 const Nav = () => {
 	const [scrolled, setScrolled] = useState(false);
 	const [isOpen, setIsOpen] = useState(false);
-	const [activeId, setActiveId] = useState('about');
+	const [section, setSection] = useState('about');
+	const onBlog = usePathname().startsWith('/blog');
+	const activeId = onBlog ? 'blog' : section;
 
 	const { scrollY } = useScroll();
 	useMotionValueEvent(scrollY, 'change', (latest) => {
@@ -42,7 +45,7 @@ const Nav = () => {
 					.filter((entry) => entry.isIntersecting)
 					.sort((a, b) => b.intersectionRatio - a.intersectionRatio);
 				if (visible[0]) {
-					setActiveId(visible[0].target.id);
+					setSection(visible[0].target.id);
 				}
 			},
 			{ rootMargin: '-45% 0px -45% 0px', threshold: [0, 0.25, 0.5, 1] }
